@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>CSV Inventur Tool</title>
+    <style>
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📦 CSV Inventur Tool</h1>
+            <p>Lade jetzt deine CSV-Datei hoch</p>
+        </div>
+        
+        <div class="upload-section">
+            <div class="file-input-wrapper">
+                <input type="file" id="csvFile" accept=".csv,.txt">
+                <label for="csvFile" class="file-label">📁 CSV-Datei auswählen</label>
+            </div>
+            <div class="file-name" id="fileName"></div>
+            <button class="export-btn" id="exportBtn">💾 Als CSV exportieren</button>
+        </div>
+        
+        
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <p style="margin-top: 20px; color: #666;">Datei wird verarbeitet...</p>
+        </div>
+        
+        <div class="results-section" id="results">
+            <div class="stats">
+                <div class="stat-card">
+                    <h3 id="totalCount">0</h3>
+                    <p>Gesamt Einträge</p>
+                </div>
+            </div>
+            
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="🔍 Suche nach K-Nummer oder Artikel...">
+            </div>
+            
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>K-Nummer</th>
+                            <th>Artikel</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tableBody">
+                    </tbody>
+                </table>
+            </div>
+            
+            <button class="export-btn" id="exportBtn">💾 Als CSV exportieren</button>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
