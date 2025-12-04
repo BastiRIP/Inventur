@@ -1,0 +1,13 @@
+Fertig! Du findest jetzt zwei neue Dateien:
+
+csv_filter.py (enthält die Filterfunktion)
+csv_inventur_gui.py (startet die PyQt5-Oberfläche)
+
+Du benötigst nur noch das Paket PyQt5:
+[ ]TODO pip install pyqt5
+
+Starte dann das Tool mit:
+[ ]TODO  python csv_inventur_gui.py
+
+Die Oberfläche bietet Datei-Öffnen, Suche, Tabelle und CSV-Export – wie dein Webtool, aber als Desktop-App! Sag Bescheid, wenn du Anpassungen oder weitere Features möchtest.
+
